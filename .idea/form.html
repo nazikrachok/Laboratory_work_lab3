@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторна №2 — Форма та пагінація</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+<header>
+    <h1>Лабораторна №2 — Форма підтримки кампанії</h1>
+</header>
+
+<main>
+    <section class="form-section">
+        <h2>Заповніть форму</h2>
+
+        <form action="#" method="post" class="support-form">
+            <div class="form-group">
+                <label for="name">Ім’я:</label>
+                <input type="text" id="name" name="name" placeholder="Введіть ваше ім’я" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>Ваша участь у кампанії:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="role" value="volunteer" required> Волонтер</label>
+                    <label><input type="radio" name="role" value="member"> Член команди</label>
+                    <label><input type="radio" name="role" value="observer"> Спостерігач</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Сфери, які вас цікавлять:</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="interest" value="education"> Освіта</label>
+                    <label><input type="checkbox" name="interest" value="it"> IT</label>
+                    <label><input type="checkbox" name="interest" value="business"> Бізнес</label>
+                    <label><input type="checkbox" name="interest" value="ecology"> Екологія</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="region">Оберіть ваш регіон:</label>
+                <select id="region" name="region">
+                    <option>Київ</option>
+                    <option>Львів</option>
+                    <option>Харків</option>
+                    <option>Одеса</option>
+                    <option>Дніпро</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Ваші коментарі або побажання:</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit">Надіслати</button>
+                <button type="reset">Очистити</button>
+            </div>
+        </form>
+    </section>
+    <section class="pagination-section">
+        <h2>Інформація про учасників партії</h2>
+        <div class="pagination-box">
+            <a href="members1.html" class="page-btn">&lt;</a>
+            <a href="members1.html" class="page-btn">1</a>
+            <a href="members2.html" class="page-btn">2</a>
+            <a href="members3.html" class="page-btn">3</a>
+            <a href="members4.html" class="page-btn">4</a>
+            <a href="members5.html" class="page-btn">5</a>
+            <a href="members2.html" class="page-btn">&gt;</a>
+        </div>
+    </section>
+</main>
+<footer>
+    <p>© 2025 Рак Назар. Лабораторна №2. Усі права захищені.</p>
+</footer>
+</body>
+</html>

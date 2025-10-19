@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Кандидат у Президенти Рак Назар — Презентація</title>
+    <meta name="description" content="Офіційна сторінка кандидата Рака Назара — програма, графік зустрічей, медіа та підтримка">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+    <div class="container top">
+        <div>
+            <h1>Рак Назар — Кандидат у Президенти</h1>
+            <div style="margin-top:8px;color:rgba(255,255,255,0.85)">
+                Офіційна сторінка кампанії — програма, зустрічі, підтримка
+            </div>
+        </div>
+        <nav style=margin:auto">
+            <ul class="nav-list" role="navigation" aria-label="Головне меню">
+                <li><a href="#about">Про кандидата</a></li>
+                <li><a href="#schedule">Графік зустрічей</a></li>
+                <li><a href="#supporters">Підтримка</a></li>
+                <li><a href="#media">Медіа</a></li>
+                <li><a href="form.html">Форма</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section id="about" class="card">
+        <div class="profile">
+            <img src="media/photoraka.jpg" alt="Фото Рака, просто Рака">
+            <div class="bio">
+                <h2>Біографія</h2>
+                <p><strong>Рак Назар</strong> — геній, міліардер, плейбой, філантроп і лідер змін. Народився у 2007 році. Має вищу освіту у сфері IT. Працював у Google, а також у Microsoft, займаючись проблемами, просто проблемами.</p>
+                <p>Пріоритети кампанії: боротьба з раком (struggle with oneself, accidental suicide), підвищення якості освіти, розвиток інфраструктури, прозоре управління державою та підтримка малого бізнесу.</p>
+                <p><strong>Ключові досягнення:</strong> 500+ задач на CF, 2 лабораторні від Олександра Володимировича Міци вже 5 потужний карєрний рітс, курси на Udemy, робота лектором в літній школі програмування і спільноті Unlimited Excellence</p>
+                <p style="margin-top:8px">
+                    <a href="#media">Прослухати промову</a> або <a href="#schedule">подивитись графік зустрічей</a>.
+                </p>
+            </div>
+        </div>
+    </section>
+    <aside>
+        <div class="card">
+            <h3>Контакт</h3>
+            <p>Офіс кампанії: вул. Прикладна, 1, Київ<br>
+                Телефон: +380 (44) 123-45-67<br>
+                Email: info@example.com</p>
+            <p style="margin-top:8px">
+                <strong>Підтримайте кампанію:</strong><br>
+                <button id="donateBtn" class="donate-button">
+                    Пожертвувати
+                </button>
+            </p>
+            <div id="donateModal" class="donate-modal">
+                <div class="donate-modal-content">
+                    <h3>Реквізити для пожертви</h3>
+                    <p>💳 IBAN: UA12345678901234567890</p>
+                    <p>PayPal: <a href="mailto:donate@example.com">donate@example.com</a></p>
+                    <button id="closeDonate" class="close-donate">Закрити</button>
+                </div>
+            </div>
+
+            <script>
+                const donateBtn = document.getElementById("donateBtn");
+                const donateModal = document.getElementById("donateModal");
+                const closeDonate = document.getElementById("closeDonate");
+
+                donateBtn.onclick = () => donateModal.style.display = "flex";
+                closeDonate.onclick = () => donateModal.style.display = "none";
+            </script>
+        </div>
+        <div class="card" style="margin-top:16px">
+            <h3>Швидкі посилання</h3>
+            <ul style="padding-left:16px;margin:0">
+                <li><a href="#about">Про кандидата</a></li>
+                <li><a href="#schedule">Графік</a></li>
+                <li><a href="#supporters">Підтримка</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <section id="schedule" class="card">
+        <h2>Таблиця: Графік зустрічей із виборцями</h2>
+        <table aria-label="Графік зустрічей">
+            <thead>
+            <tr><th>Дата</th><th>Місто</th><th>Місце</th><th>Час</th></tr>
+            </thead>
+            <tbody>
+            <tr><td>20 вересня 2025</td><td>Київ</td><td>Парк ім. Шевченка</td><td>12:00</td></tr>
+            <tr><td>23 вересня 2025</td><td>Львів</td><td>Площа Ринок</td><td>16:00</td></tr>
+            <tr><td>27 вересня 2025</td><td>Харків</td><td>Міський Будинок Культури</td><td>18:30</td></tr>
+            <tr><td>02 жовтня 2025</td><td>Одеса</td><td>Палас-Опера</td><td>14:00</td></tr>
+            <tr><td>15 жовтня 2025</td><td>Чернівці</td><td>Проспект проспекта</td><td>13:00</td></tr>
+            <tr><td>22 жовтня 2025</td><td>Чернігів</td><td>Площа справжнього гуцула</td><td>15:00</td></tr>
+            <tr><td>1 вересня 2025</td><td>Ужгород</td><td>Факультет інформаційних технологій</td><td>10:00</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="supporters" class="card supporters">
+        <h2>Політичні сили, що підтримують кандидата:</h2>
+        <ul>
+            <li><a href="https://example.com/party1" target="_blank" rel="noopener">Партія "Відродження"</a></li>
+            <li><a href="https://example.com/party2" target="_blank" rel="noopener">Громадський рух "Розвиток"</a></li>
+            <li><a href="https://example.com/ngo-education" target="_blank" rel="noopener">ГО "Освіта для всіх"</a></li>
+            <li><a href="https://example.com/union-workers" target="_blank" rel="noopener">Профспілка працівників</a></li>
+        </ul>
+    </section>
+
+    <section id="media" class="card media">
+        <h2>Аудіо</h2>
+        <h3>Промова кандидата (аудіо)</h3>
+        <audio controls preload="none">
+            <source src="media/Presidentaudio.mp3" type="audio/mpeg">
+            <source src="media/Presidentaudio.ogg" type="audio/ogg">
+            <source src="media/Presidentaudio.m4a" type="audio/mp4">
+            Ваш браузер не підтримує аудіо.
+            <a href="media/Presidentaudio.mp3">Завантажити аудіо.</a>
+        </audio>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Зворотний зв’язок</h2>
+        <p>Надішліть нам повідомлення — ми отримаємо його на Gmail.</p>
+        <form action="mailto:yourgmail@gmail.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Ваше ім’я" required>
+            <input type="email" name="email" placeholder="Ваш Email" required>
+            <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+            <button type="submit">Надіслати</button>
+        </form>
+    </section>
+</main>
+
+<footer class="container">
+    <div class="card" style="display:inline-block;max-width:var(--maxw)">
+        <p style="margin:8px 12px">© 2025 Команда кампанії. Усі права захищені. Політика конфіденційності | Контакти</p>
+    </div>
+</footer>
+</body>
+</html>

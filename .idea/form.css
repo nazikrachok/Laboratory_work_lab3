@@ -1,0 +1,209 @@
+:root {
+    --accent: #0b6e4f;
+    --bg: #f7f9fb;
+    --card: #ffffff;
+    --muted: #6b7280;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: #0b1720;
+}
+
+header {
+    background: linear-gradient(90deg, var(--accent), #0a5b43);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.form-section, .pagination-section {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.support-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+select, input[type="text"], input[type="email"], textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #094d36;
+}
+
+.form-actions {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.pagination-section {
+    text-align: center;
+}
+
+.pagination-box {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 150px;
+    border: 2px solid var(--accent);
+    border-radius: 12px;
+    margin: 20px auto;
+    overflow: hidden;
+    background: rgba(11,110,79,0.08);
+}
+
+.page-btn {
+    position: absolute;
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    user-select: none;
+    font-size: 16px;
+}
+
+.page-btn:nth-child(1) { animation: float1 7s linear infinite; }
+.page-btn:nth-child(2) { animation: float2 8s linear infinite; }
+.page-btn:nth-child(3) { animation: float3 6s linear infinite; }
+.page-btn:nth-child(4) { animation: float4 9s linear infinite; }
+.page-btn:nth-child(5) { animation: float5 7.5s linear infinite; }
+.page-btn:nth-child(6) { animation: float6 8.5s linear infinite; }
+
+@keyframes float1 {
+    0% { top: 5%; left: 5%; }
+    25% { top: 60%; left: 20%; }
+    50% { top: 30%; left: 80%; }
+    75% { top: 70%; left: 60%; }
+    100% { top: 5%; left: 5%; }
+}
+
+@keyframes float2 {
+    0% { top: 10%; left: 60%; }
+    20% { top: 50%; left: 10%; }
+    40% { top: 20%; left: 80%; }
+    60% { top: 70%; left: 50%; }
+    80% { top: 40%; left: 30%; }
+    100% { top: 10%; left: 60%; }
+}
+
+@keyframes float3 {
+    0% { top: 30%; left: 30%; }
+    25% { top: 60%; left: 50%; }
+    50% { top: 10%; left: 80%; }
+    75% { top: 50%; left: 20%; }
+    100% { top: 30%; left: 30%; }
+}
+
+@keyframes float4 {
+    0% { top: 50%; left: 10%; }
+    20% { top: 20%; left: 70%; }
+    40% { top: 70%; left: 30%; }
+    60% { top: 10%; left: 50%; }
+    80% { top: 40%; left: 80%; }
+    100% { top: 50%; left: 10%; }
+}
+
+@keyframes float5 {
+    0% { top: 70%; left: 50%; }
+    20% { top: 30%; left: 10%; }
+    40% { top: 60%; left: 80%; }
+    60% { top: 20%; left: 30%; }
+    80% { top: 50%; left: 60%; }
+    100% { top: 70%; left: 50%; }
+}
+
+@keyframes float6 {
+    0% { top: 20%; left: 80%; }
+    25% { top: 60%; left: 60%; }
+    50% { top: 10%; left: 20%; }
+    75% { top: 50%; left: 50%; }
+    100% { top: 20%; left: 80%; }
+}
+
+.page-btn:hover {
+    transform: scale(1.1);
+    background: #094d36;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    padding: 20px;
+}
+
+.members-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.members-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.member-card {
+    background: var(--card);
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    padding: 15px;
+    width: 250px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
